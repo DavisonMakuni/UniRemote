@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+.kotlin/
+
+# Local configuration
+local.properties
+
+# Nested duplicate project
+/UniRemote/
+
+# Signing files
+*.jks
+*.keystore
+
+# Environment secrets
+.env
+.env.*

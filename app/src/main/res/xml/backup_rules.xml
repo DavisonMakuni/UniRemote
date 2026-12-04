@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Backup rules for Android 11 and older.
+    The secrets file holds pairing tokens encrypted with a key that only exists
+    on this phone, so a restored copy on another phone would be unreadable.
+    It is excluded from backup.
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="uniremote_secrets.xml" />
+</full-backup-content>
